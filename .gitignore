@@ -1,0 +1,18 @@
+# Ambiente virtual
+venv/
+
+# Cache do fastf1
+data/raw/
+data/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Sistema
+.DS_Store
+Thumbs.db
