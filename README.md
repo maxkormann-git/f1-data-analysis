@@ -15,8 +15,9 @@ Desenvolver habilidades práticas de análise de dados aplicadas a um domínio r
 ```
 F1 Data Analysis/
 │
-├── F1_laptime_explorer.ipynb       # Notebook 01 — Coleta e exploração de dados
+├── 01_F1_laptime_explorer.ipynb    # Notebook 01 — Coleta e exploração de dados
 ├── 02_tire_degradation.ipynb       # Notebook 02 — Análise de degradação de pneus
+├── 03_safety_car_impact.ipynb      # Notebook 03 — Impacto do Virtual Safety Car
 │
 ├── outputs/
 │   └── figures/                    # Gráficos gerados pelos notebooks
@@ -48,9 +49,21 @@ Análise aprofundada do comportamento dos compostos de pneu ao longo da corrida.
 - Evolução dos stints por piloto
 - Heatmap de tempo médio por piloto e composto
 
+### 03 — Safety Car Impact Analysis
+Análise do impacto do Virtual Safety Car (VSC) no GP do Bahrain 2023. Identifica os períodos de neutralização, mapeia as estratégias de pit stop adotadas e mede a recuperação de ritmo dos pilotos após o restart.
+
+**Análises:**
+- Distribuição de status de pista ao longo da corrida
+- Timeline de voltas colorida por condição (Verde / Virtual SC)
+- Recuperação de ritmo após o restart (média do pelotão + linhas individuais)
+- Dispersão de pit stops na timeline com identificação dos pits durante o VSC
+- Custo de tempo do pit stop por contexto (pista verde vs Virtual SC)
+
 ---
 
 ## Principais Resultados
+
+### Degradação de Pneus
 
 | Composto | Degradação (s/volta) | Perda em 20 voltas |
 |----------|---------------------|--------------------|
@@ -58,6 +71,17 @@ Análise aprofundada do comportamento dos compostos de pneu ao longo da corrida.
 | SOFT     | ~0.015s             | ~0.30s             |
 
 > O composto HARD apresentou degradação ~2.3x menor que o SOFT, explicando a estratégia dominante de stint longo com HARD adotada pela maioria dos pilotos no Bahrain 2023.
+
+### Virtual Safety Car
+
+| Métrica                        | Valor         |
+|-------------------------------|---------------|
+| Período do VSC                | Voltas ~39–41 |
+| Pilotos que pararam no VSC    | 6             |
+| Ritmo médio no restart        | ~1.2s abaixo do baseline |
+| Voltas para recuperar ritmo   | ~4–5 voltas   |
+
+> Vários pilotos aproveitaram a janela do VSC para realizar pit stops sem perda significativa de posição na pista. O ritmo médio do pelotão levou cerca de 4–5 voltas para retornar ao nível pré-neutralização.
 
 ---
 
@@ -80,8 +104,9 @@ Análise aprofundada do comportamento dos compostos de pneu ao longo da corrida.
 pip install -r requirements.txt
 
 # 2. Executar os notebooks na ordem
-# Notebook 01: F1_laptime_explorer.ipynb
+# Notebook 01: 01_F1_laptime_explorer.ipynb
 # Notebook 02: 02_tire_degradation.ipynb
+# Notebook 03: 03_safety_car_impact.ipynb
 ```
 
 O fastf1 faz cache dos dados automaticamente na pasta `data/raw/` após o primeiro download.
