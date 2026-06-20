@@ -6,7 +6,7 @@ Projeto de análise exploratória de dados da temporada 2023 de Fórmula 1, util
 
 ## Objetivo
 
-Desenvolver habilidades práticas de análise de dados aplicadas a um domínio real e rico em informações: a Fórmula 1. Cada notebook aborda uma dimensão diferente da corrida, construindo progressivamente um entendimento completo do GP do Bahrain 2023.
+O timing de pit stops sob um Virtual Safety Car pode explicar vantagens estratégicas? A escolha do composto de pneu explica a consistência dos tempos de volta? Este projeto responde ambas as perguntas utilizando dados oficiais de telemetria da F1, cobrindo 20 pilotos e 57 voltas do GP do Bahrain 2023.
 
 ---
 
@@ -49,6 +49,8 @@ Análise aprofundada do comportamento dos compostos de pneu ao longo da corrida.
 - Evolução dos stints por piloto
 - Heatmap de tempo médio por piloto e composto
 
+![Curvas de Degradação por Composto](outputs/figures/02b_degradation_curves.png)
+
 ### 03 — Safety Car Impact Analysis
 Análise do impacto do Virtual Safety Car (VSC) no GP do Bahrain 2023. Identifica os períodos de neutralização, mapeia as estratégias de pit stop adotadas e mede a recuperação de ritmo dos pilotos após o restart.
 
@@ -58,6 +60,10 @@ Análise do impacto do Virtual Safety Car (VSC) no GP do Bahrain 2023. Identific
 - Recuperação de ritmo após o restart (média do pelotão + linhas individuais)
 - Dispersão de pit stops na timeline com identificação dos pits durante o VSC
 - Custo de tempo do pit stop por contexto (pista verde vs Virtual SC)
+
+![Timeline da Corrida](outputs/figures/03b_race_timeline.png)
+
+![Estratégia de Pit Stop](outputs/figures/03d_pit_strategy.png)
 
 ---
 
