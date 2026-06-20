@@ -91,6 +91,20 @@ Analysis of the Virtual Safety Car (VSC) impact on the 2023 Bahrain GP. Identifi
 
 ---
 
+## Conclusions
+
+This project started with two concrete questions and both were answered with data:
+
+**1. Does tire compound choice explain lap time consistency?**
+Yes. The HARD compound degraded at ~0.006s/lap vs ~0.015s/lap for SOFT — a 2.3x difference. Over a 20-lap stint, that gap becomes 0.30s of accumulated time loss per lap on SOFT. This directly explains why the dominant strategy in Bahrain 2023 was a long HARD stint: the compound simply held its pace better on a high-degradation circuit.
+
+**2. Can VSC pit stop timing explain strategic advantages?**
+Yes. 6 drivers pitted during the VSC window (laps 39–41), effectively getting a "free" stop — they lost pit lane time but did so while competitors were also forced to slow down, minimizing track position loss. The pace recovery data shows the fleet took 4–5 laps to return to baseline after the restart, confirming the VSC created a genuine strategic inflection point in the race.
+
+> Both findings are consistent with known F1 strategy theory and validated here with real telemetry data — showing that data analysis can quantify decisions that are usually made by intuition on the pit wall.
+
+---
+
 ## Tech Stack
 
 | Library        | Usage                                        |
